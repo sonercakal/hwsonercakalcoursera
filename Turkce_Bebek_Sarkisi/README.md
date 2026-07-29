@@ -15,16 +15,16 @@ output/minik_ellerim.mp4
 
 | Özellik            | Değer |
 |--------------------|-------|
-| Süre               | 74.8 saniye (60–90 sn hedefinde, 2 dk sınırının altında) |
+| Süre               | 72.5 saniye (60–90 sn hedefinde, 2 dk sınırının altında) |
 | Çözünürlük         | 1080 x 1920 (dikey 9:16 — YouTube Shorts) |
 | FPS                | 30 |
 | Video codec        | H.264 (yuv420p, High profile) |
 | Ses codec          | AAC, 44.1 kHz, stereo, 160 kbps |
-| Dosya boyutu       | ~19.5 MB |
+| Dosya boyutu       | ~18.1 MB |
 | Konteyner          | MP4 (faststart) |
 
 Kalite kontrolü `ffprobe`/`ffmpeg volumedetect` ile doğrulanmıştır: süre, çözünürlük,
-FPS, video/ses codec'leri ve ses seviyesi (clipping yok, mean ≈ -18.4 dB, max ≈ -0.7 dB)
+FPS, video/ses codec'leri ve ses seviyesi (clipping yok, mean ≈ -18.1 dB, max ≈ -0.8 dB)
 hedeflerle uyumludur.
 
 ## Kullanılan araçlar (hepsi ücretsiz/yerel)
@@ -33,12 +33,34 @@ hedeflerle uyumludur.
 - **Pillow** — karakterlerin (tavşan, ayıcık, kedi), arkaplanın (gökyüzü gradyanı,
   güneş, bulutlar, yıldızlar, balonlar) ve Türkçe altyazı/başlıkların prosedürel çizimi
 - **NumPy / SciPy** — enstrümantal müziğin (ukulele/piyano/ksilofon benzeri sentezlenmiş
-  notalar) ve alkış efektlerinin sıfırdan sentezlenmesi, ses miksajı, ses yeniden örnekleme
+  notalar) ve alkış efektlerinin sıfırdan sentezlenmesi, ses miksajı, konvolüsyon reverb,
+  ses yeniden örnekleme
 - **MoviePy 2.x** — kare kare üretilen animasyonun sesle senkronize edilip video olarak export edilmesi
 - **espeak-ng + mbrola (tr2 — Türkçe kadın ses)** — vokal seslendirme (TTS), tamamen yerel/çevrimdışı
-- **FFmpeg / ffprobe** — video encode (H.264/AAC) ve otomatik kalite kontrolü
+- **FFmpeg / ffprobe** — vokal son-işleme (EQ, chorus, echo, compressor, loudnorm), video encode (H.264/AAC) ve otomatik kalite kontrolü
 
 Ücretli hiçbir servis veya API anahtarı kullanılmamıştır.
+
+### Ses kalitesi güncellemesi (v2)
+
+İlk sürümdeki sesin "robotik" ve düz bulunması üzerine ses hattı baştan gözden geçirildi:
+
+- **Vokal:** Gerçek bir nötral/insansı Türkçe TTS motoru (ör. Piper neural TTS) araştırıldı;
+  Piper motoru yerel olarak kurulabildi, fakat Türkçe ses modelleri yalnızca huggingface.co
+  üzerinden dağıtılıyor ve bu oturumun ağ erişimi (yalnızca pypi/npm/GitHub gibi paket
+  kaynaklarına izin veren bir allowlist üzerinden çalışıyor) o adrese bağlanmaya izin
+  vermiyor — bu nedenle ücretli olmayan, tamamen yerel tek seçenek espeak-ng + mbrola
+  (tr2) olarak kaldı. Robotik hissi elden geldiğince azaltmak için:
+  - satırdan satıra hafif perde/hız varyasyonu eklendi (tek düze/monoton okuma hissi kırıldı),
+  - her satır ffmpeg ile işlendi: EQ (sıcaklık ekleme + sert 3-4 kHz "robot" bandını bastırma),
+    hafif chorus (doğal genişlik), kısa echo (kuru/steril hissi azaltma), compressor (ani
+    seviye sıçramalarını yumuşatma) ve loudnorm (tutarlı ses seviyesi).
+- **Müzik:** Tamamen yeniden bestelendi/sentezlendi — tekil pentatonik döngü yerine
+  I-vi-IV-V akor ilerlemesi üzerine kurulu, akor değişimleriyle hareket eden bir melodi;
+  "ukulele" tonu artık iki hafif detune edilmiş sesin (unison) toplamı ile daha dolgun;
+  her nota için küçük rastgele zamanlama/velocity/pan farkları eklenerek (humanize) mekanik
+  hissi azaltıldı; her ölçüye yumuşak bir sub-bass eklendi; tüm müzik yatağına basit bir
+  konvolüsyon reverb uygulanarak kuru/sentetik "test tonu" hissi giderildi.
 
 ## Proje yapısı
 

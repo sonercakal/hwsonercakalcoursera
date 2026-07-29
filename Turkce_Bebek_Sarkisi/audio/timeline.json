@@ -1,5 +1,5 @@
 {
-  "total_duration": 74.824,
+  "total_duration": 72.484,
   "intro_silence": 2.2,
   "outro_silence": 3.0,
   "lines": [
@@ -10,134 +10,134 @@
       "gap_after": 0.7,
       "banner": "Haydi Minik Eller!",
       "start": 2.2,
-      "dur": 2.994,
-      "end": 5.194
+      "dur": 2.848,
+      "end": 5.048
     },
     {
       "id": "l02",
       "text": "Minik ellerim burada",
       "action": "present_hands",
       "gap_after": 0.4,
-      "start": 5.894,
-      "dur": 2.203,
-      "end": 8.097
+      "start": 5.748,
+      "dur": 2.193,
+      "end": 7.941
     },
     {
       "id": "l03",
       "text": "Şıp şıp şıp oynar",
       "action": "clap",
       "gap_after": 0.4,
-      "start": 8.497,
-      "dur": 1.964,
-      "end": 10.461
+      "start": 8.341,
+      "dur": 1.852,
+      "end": 10.193
     },
     {
       "id": "l04",
       "text": "Bir sağa bir sola",
       "action": "side_to_side",
       "gap_after": 0.4,
-      "start": 10.861,
-      "dur": 1.774,
-      "end": 12.635
+      "start": 10.593,
+      "dur": 1.747,
+      "end": 12.34
     },
     {
       "id": "l05",
       "text": "Minik ellerim oynar",
       "action": "present_hands",
       "gap_after": 0.8,
-      "start": 13.035,
-      "dur": 2.09,
-      "end": 15.125
+      "start": 12.74,
+      "dur": 1.946,
+      "end": 14.686
     },
     {
       "id": "l06",
       "text": "Şıp şıp şıp, alkış yapalım",
       "action": "clap",
       "gap_after": 0.4,
-      "start": 15.925,
-      "dur": 2.9,
-      "end": 18.825
+      "start": 15.486,
+      "dur": 2.777,
+      "end": 18.263
     },
     {
       "id": "l07",
       "text": "Şıp şıp şıp, hep beraber",
       "action": "clap",
       "gap_after": 0.9,
-      "start": 19.225,
-      "dur": 2.654,
-      "end": 21.879
+      "start": 18.663,
+      "dur": 2.611,
+      "end": 21.274
     },
     {
       "id": "l08",
       "text": "Ellerim yukarı çıkıyor",
       "action": "hands_up",
       "gap_after": 0.4,
-      "start": 22.779,
-      "dur": 2.355,
-      "end": 25.134
+      "start": 22.174,
+      "dur": 2.22,
+      "end": 24.394
     },
     {
       "id": "l09",
       "text": "Ellerim aşağı iniyor",
       "action": "hands_down",
       "gap_after": 0.4,
-      "start": 25.534,
-      "dur": 2.112,
-      "end": 27.646
+      "start": 24.794,
+      "dur": 2.071,
+      "end": 26.865
     },
     {
       "id": "l10",
       "text": "Yukarı aşağı dans ediyor",
       "action": "updown_dance",
       "gap_after": 0.4,
-      "start": 28.046,
-      "dur": 2.421,
-      "end": 30.467
+      "start": 27.265,
+      "dur": 2.255,
+      "end": 29.52
     },
     {
       "id": "l11",
       "text": "Minik ellerim oynar",
       "action": "present_hands",
       "gap_after": 0.8,
-      "start": 30.867,
-      "dur": 2.09,
-      "end": 32.957
+      "start": 29.92,
+      "dur": 2.019,
+      "end": 31.939
     },
     {
       "id": "l12",
       "text": "Parmaklarım kıpır kıpır",
       "action": "wiggle_fingers",
       "gap_after": 0.4,
-      "start": 33.757,
-      "dur": 2.49,
-      "end": 36.247
+      "start": 32.739,
+      "dur": 2.479,
+      "end": 35.218
     },
     {
       "id": "l13",
       "text": "Küçük elim sallanır",
       "action": "wave_hand",
       "gap_after": 0.4,
-      "start": 36.647,
-      "dur": 2.174,
-      "end": 38.821
+      "start": 35.618,
+      "dur": 2.062,
+      "end": 37.68
     },
     {
       "id": "l14",
       "text": "Merhaba merhaba diyelim",
       "action": "wave_hand",
       "gap_after": 0.4,
-      "start": 39.221,
-      "dur": 2.447,
-      "end": 41.668
+      "start": 38.08,
+      "dur": 2.347,
+      "end": 40.427
     },
     {
       "id": "l15",
       "text": "Minik ellerim oynar",
       "action": "present_hands",
       "gap_after": 0.9,
-      "start": 42.068,
-      "dur": 2.09,
-      "end": 44.158
+      "start": 40.827,
+      "dur": 2.051,
+      "end": 42.878
     },
     {
       "id": "l02b",
@@ -145,63 +145,63 @@
       "action": "present_hands",
       "gap_after": 0.4,
       "banner": "Tekrar edelim!",
-      "start": 45.058,
-      "dur": 2.203,
-      "end": 47.261
+      "start": 43.778,
+      "dur": 2.046,
+      "end": 45.824
     },
     {
       "id": "l03b",
       "text": "Şıp şıp şıp oynar",
       "action": "clap",
       "gap_after": 0.4,
-      "start": 47.661,
-      "dur": 1.964,
-      "end": 49.625
+      "start": 46.224,
+      "dur": 1.954,
+      "end": 48.178
     },
     {
       "id": "l04b",
       "text": "Bir sağa bir sola",
       "action": "side_to_side",
       "gap_after": 0.4,
-      "start": 50.025,
-      "dur": 1.774,
-      "end": 51.799
+      "start": 48.578,
+      "dur": 1.699,
+      "end": 50.277
     },
     {
       "id": "l06b",
       "text": "Şıp şıp şıp, alkış yapalım",
       "action": "clap",
       "gap_after": 0.4,
-      "start": 52.199,
-      "dur": 2.9,
-      "end": 55.099
+      "start": 50.677,
+      "dur": 2.777,
+      "end": 53.454
     },
     {
       "id": "l07b",
       "text": "Şıp şıp şıp, hep beraber",
       "action": "clap",
       "gap_after": 0.9,
-      "start": 55.499,
-      "dur": 2.654,
-      "end": 58.153
+      "start": 53.854,
+      "dur": 2.584,
+      "end": 56.438
     },
     {
       "id": "l16",
       "text": "Şıp şıp, yukarı, aşağı, sallan",
       "action": "fast_repeat",
       "gap_after": 0.4,
-      "start": 59.053,
-      "dur": 3.884,
-      "end": 62.937
+      "start": 57.338,
+      "dur": 3.583,
+      "end": 60.921
     },
     {
       "id": "l17",
       "text": "Minik ellerim oynar, oynar, oynar",
       "action": "fast_repeat",
       "gap_after": 0.9,
-      "start": 63.337,
-      "dur": 3.725,
-      "end": 67.062
+      "start": 61.321,
+      "dur": 3.526,
+      "end": 64.847
     },
     {
       "id": "l18",
@@ -209,9 +209,9 @@
       "action": "wave_bye",
       "gap_after": 0.4,
       "banner": "Hoşça kal!",
-      "start": 67.962,
-      "dur": 3.462,
-      "end": 71.424
+      "start": 65.747,
+      "dur": 3.337,
+      "end": 69.084
     }
   ]
 }

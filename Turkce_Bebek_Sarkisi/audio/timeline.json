@@ -1,0 +1,217 @@
+{
+  "total_duration": 74.824,
+  "intro_silence": 2.2,
+  "outro_silence": 3.0,
+  "lines": [
+    {
+      "id": "l01",
+      "text": "Haydi minik eller, merhaba!",
+      "action": "wave_hello",
+      "gap_after": 0.7,
+      "banner": "Haydi Minik Eller!",
+      "start": 2.2,
+      "dur": 2.994,
+      "end": 5.194
+    },
+    {
+      "id": "l02",
+      "text": "Minik ellerim burada",
+      "action": "present_hands",
+      "gap_after": 0.4,
+      "start": 5.894,
+      "dur": 2.203,
+      "end": 8.097
+    },
+    {
+      "id": "l03",
+      "text": "Şıp şıp şıp oynar",
+      "action": "clap",
+      "gap_after": 0.4,
+      "start": 8.497,
+      "dur": 1.964,
+      "end": 10.461
+    },
+    {
+      "id": "l04",
+      "text": "Bir sağa bir sola",
+      "action": "side_to_side",
+      "gap_after": 0.4,
+      "start": 10.861,
+      "dur": 1.774,
+      "end": 12.635
+    },
+    {
+      "id": "l05",
+      "text": "Minik ellerim oynar",
+      "action": "present_hands",
+      "gap_after": 0.8,
+      "start": 13.035,
+      "dur": 2.09,
+      "end": 15.125
+    },
+    {
+      "id": "l06",
+      "text": "Şıp şıp şıp, alkış yapalım",
+      "action": "clap",
+      "gap_after": 0.4,
+      "start": 15.925,
+      "dur": 2.9,
+      "end": 18.825
+    },
+    {
+      "id": "l07",
+      "text": "Şıp şıp şıp, hep beraber",
+      "action": "clap",
+      "gap_after": 0.9,
+      "start": 19.225,
+      "dur": 2.654,
+      "end": 21.879
+    },
+    {
+      "id": "l08",
+      "text": "Ellerim yukarı çıkıyor",
+      "action": "hands_up",
+      "gap_after": 0.4,
+      "start": 22.779,
+      "dur": 2.355,
+      "end": 25.134
+    },
+    {
+      "id": "l09",
+      "text": "Ellerim aşağı iniyor",
+      "action": "hands_down",
+      "gap_after": 0.4,
+      "start": 25.534,
+      "dur": 2.112,
+      "end": 27.646
+    },
+    {
+      "id": "l10",
+      "text": "Yukarı aşağı dans ediyor",
+      "action": "updown_dance",
+      "gap_after": 0.4,
+      "start": 28.046,
+      "dur": 2.421,
+      "end": 30.467
+    },
+    {
+      "id": "l11",
+      "text": "Minik ellerim oynar",
+      "action": "present_hands",
+      "gap_after": 0.8,
+      "start": 30.867,
+      "dur": 2.09,
+      "end": 32.957
+    },
+    {
+      "id": "l12",
+      "text": "Parmaklarım kıpır kıpır",
+      "action": "wiggle_fingers",
+      "gap_after": 0.4,
+      "start": 33.757,
+      "dur": 2.49,
+      "end": 36.247
+    },
+    {
+      "id": "l13",
+      "text": "Küçük elim sallanır",
+      "action": "wave_hand",
+      "gap_after": 0.4,
+      "start": 36.647,
+      "dur": 2.174,
+      "end": 38.821
+    },
+    {
+      "id": "l14",
+      "text": "Merhaba merhaba diyelim",
+      "action": "wave_hand",
+      "gap_after": 0.4,
+      "start": 39.221,
+      "dur": 2.447,
+      "end": 41.668
+    },
+    {
+      "id": "l15",
+      "text": "Minik ellerim oynar",
+      "action": "present_hands",
+      "gap_after": 0.9,
+      "start": 42.068,
+      "dur": 2.09,
+      "end": 44.158
+    },
+    {
+      "id": "l02b",
+      "text": "Minik ellerim burada",
+      "action": "present_hands",
+      "gap_after": 0.4,
+      "banner": "Tekrar edelim!",
+      "start": 45.058,
+      "dur": 2.203,
+      "end": 47.261
+    },
+    {
+      "id": "l03b",
+      "text": "Şıp şıp şıp oynar",
+      "action": "clap",
+      "gap_after": 0.4,
+      "start": 47.661,
+      "dur": 1.964,
+      "end": 49.625
+    },
+    {
+      "id": "l04b",
+      "text": "Bir sağa bir sola",
+      "action": "side_to_side",
+      "gap_after": 0.4,
+      "start": 50.025,
+      "dur": 1.774,
+      "end": 51.799
+    },
+    {
+      "id": "l06b",
+      "text": "Şıp şıp şıp, alkış yapalım",
+      "action": "clap",
+      "gap_after": 0.4,
+      "start": 52.199,
+      "dur": 2.9,
+      "end": 55.099
+    },
+    {
+      "id": "l07b",
+      "text": "Şıp şıp şıp, hep beraber",
+      "action": "clap",
+      "gap_after": 0.9,
+      "start": 55.499,
+      "dur": 2.654,
+      "end": 58.153
+    },
+    {
+      "id": "l16",
+      "text": "Şıp şıp, yukarı, aşağı, sallan",
+      "action": "fast_repeat",
+      "gap_after": 0.4,
+      "start": 59.053,
+      "dur": 3.884,
+      "end": 62.937
+    },
+    {
+      "id": "l17",
+      "text": "Minik ellerim oynar, oynar, oynar",
+      "action": "fast_repeat",
+      "gap_after": 0.9,
+      "start": 63.337,
+      "dur": 3.725,
+      "end": 67.062
+    },
+    {
+      "id": "l18",
+      "text": "Hoşça kal minik eller, hoşça kal!",
+      "action": "wave_bye",
+      "gap_after": 0.4,
+      "banner": "Hoşça kal!",
+      "start": 67.962,
+      "dur": 3.462,
+      "end": 71.424
+    }
+  ]
+}
